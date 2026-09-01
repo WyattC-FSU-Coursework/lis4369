@@ -16,7 +16,7 @@
 #### README.md file should include the following items:
 
 * Screenshot of a1_tip_calculator application running
-* Link to **A1 .ipynb file**: **LINK_TO_CALCULATOR_PLACEHOLDER.ipynb** 
+* Link to A1 .ipynb file: **LINK_TO_CALCULATOR_PLACEHOLDER.ipynb** 
 * git commands w/short descriptions
 
 > This is a blockquote.
