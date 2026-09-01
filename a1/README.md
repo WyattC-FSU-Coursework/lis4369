@@ -13,7 +13,7 @@
 #### README.md file should include the following items:
 
 * Screenshot of a1_tip_calculator application running
-* Link to A1 .ipynb file: **tip_calculator.ipynb** 
+* [Link to A1 .ipynb file:](a1/a1_tip_calculator/tip_calculator.ipynb "My a1 ipynb file") 
 * git commands w/short descriptions
 
 > This is a blockquote.
