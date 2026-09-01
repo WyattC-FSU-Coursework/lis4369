@@ -4,14 +4,11 @@
 
 ### Assignment 1 Requirements:
 
-*Four Parts:*
+*Three Parts:*
 
 1. Distributed Version Control with Git and Bitbucket
 2. Development Installations
 3. Questions
-4. Bitbucket repo links:
-   a) This assignment
-   b) The completed tutorial
 
 #### README.md file should include the following items:
 
@@ -39,13 +36,13 @@
 
 *Screenshot of a1_tip_calculator application running (IDLE)*:
 
-![a1_tip_calculator running (IDLE) Screenshot](img/ampps.png)
+![a1_tip_calculator running (IDLE) Screenshot](img/tip_calculator_idle_running.png)
 
 *Screenshot of a1_tip_calculator application running (Visual Studio Code)*:
 
-![a1_tip_calculator application running (Visual Studio Code) Screenshot](img/jdk_install.png)
+![a1_tip_calculator application running (Visual Studio Code) Screenshot](img/tip_calculator_VS_running.png)
 
 *A1 Jupyter Notebook*:
 
-![A1 Jupyter Notebook Screenshot](img/android.png)
+![A1 Jupyter Notebook Screenshot](img/tip_calculator_jupyter_running.png)
 
