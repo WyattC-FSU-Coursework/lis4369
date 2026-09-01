@@ -35,7 +35,7 @@
 8. `git diff` - Displays differences between modified files and the most recent committed versions.
 
 
-#### Assignment Screenshots (Note: **BE SURE** to modify for specific course!):
+#### Assignment Screenshots:
 
 *Screenshot of a1_tip_calculator application running (IDLE)*:
 
