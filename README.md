@@ -9,8 +9,15 @@
 *Course Work Links:*
 
 1. [A1 README.md](a1/README.md "My A1 README.md file")
-    - Install something
-    - Assignment requirement
-    - Assignment requirement
+    - Install Python
+    - Install R
+    - Install R Studio
+    - Install Visual Studio Code
+    - Create *a1_tip_calculator* application
+    - Create *a1 tip calculator* on Jupyter Notebook
+    - Provided screenshots of installations
+    - Create Bitbucket repo
+    - Complete Bitbucket tutorial (bitbucketstationlocations)
+    - Provide git command descriptions
 
 2. [A2 README.md](a2/README.md "My A2 README.md file")
