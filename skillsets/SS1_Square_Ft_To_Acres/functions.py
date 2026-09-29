@@ -1,22 +1,46 @@
-# Square Feet to Acres - Functions
-# Developer: Wyatt Campbell
+"""Defines two functions:
 
+1. get_requirements()
+2. calculate_sqft_to_acre()
+"""
+
+# number of square feet in an acre (constant)
 SQ_FEET_PER_ACRE = 43560
 
 
 def get_requirements():
-    print("Square Feet to Acres\n")
-    print("Program Requirements:")
-    print("1. Research: number of square feet to acre of land.")
-    print("2. Must use float data type for user input and calculation.")
-    print("3. Format and round conversion to two decimal places.\n")
+    """Accepts 0 args. Displays program requirements."""
+    print("Developer: Wyatt Campbell")
+    print("Square Feet to Acres")
+    print(
+        "\nProgram Requirements:\n"
+        + "1. Research: number of square feet to acre of land.\n"
+        + "2. Must use float data type for user input and calculation.\n"
+        + "3. Format and round conversion to two decimal places.\n"
+    )
 
 
-def calculate_acres():
+def calculate_sqft_to_acre():
+    """Accepts 0 args. Calculates square feet to acres, and prints output."""
+    # variables hold (land) tract size and number of acres
+    tract_size = 0.0
+    acres = 0.0
+
+    # get square feet in tract
     print("Input:")
-    square_feet = float(input("Enter square feet: "))
+    tract_size = float(input("Enter square feet: "))
 
-    acres = square_feet / SQ_FEET_PER_ACRE
+    # calculate acreage
+    acres = tract_size / SQ_FEET_PER_ACRE
+
+    # print number of acres
+    # https://docs.python.org/3/library/string.html#format-specification-mini-language
+    # https://docs.python.org/3/library/string.html#formatstrings
+    # https://www.digitalocean.com/community/tutorials/how-to-use-string-formatters-in-python-3
 
     print("\nOutput:")
-    print("{0:,.2f} square feet = {1:,.2f} acres".format(square_feet, acres))
+    print(
+        "{0:,.2f} {1} {2:,.2f} {3}".format(
+            tract_size, "square feet =", acres, "acres"
+        )
+    )
