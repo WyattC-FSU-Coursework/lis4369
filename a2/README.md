@@ -50,29 +50,29 @@ This assignment sets up a dedicated conda virtual environment (`testenv`) for al
 <table>
   <tr>
     <td align="center" width="33%">
-      <a href="../skillsets/SS1_TBD"><b>Skill Set 1: TBD</b></a>
+      <a href="../skillsets/SS1_Square_Ft_To_Acres"><b>Skill Set 1: Square Feet to Acres</b></a>
     </td>
     <td align="center" width="33%">
-      <a href="../skillsets/SS2_TBD"><b>Skill Set 2: TBD</b></a>
+      <a href="../skillsets/SS2_Miles_Per_Gallon"><b>Skill Set 2: Miles Per Gallon</b></a>
     </td>
     <td align="center" width="33%">
-      <a href="../skillsets/SS3_TBD"><b>Skill Set 3: TBD</b></a>
+      <a href="../skillsets/SS3_IT_ICT_Student_Percentage"><b>Skill Set 3: IT/ICT Student Percentage</b></a>
     </td>
   </tr>
 
   <tr>
     <td align="center" width="33%">
-      <a href="../skillsets/SS1_TBD">
+      <a href="../skillsets/SS1_Square_Ft_To_Acres">
         <img src="img/SS1-Working.png" width="100%">
       </a>
     </td>
     <td align="center" width="33%">
-      <a href="../skillsets/SS2_TBD">
+      <a href="../skillsets/SS2_Miles_Per_Gallon">
         <img src="img/SS2-Working.png" width="100%">
       </a>
     </td>
     <td align="center" width="33%">
-      <a href="../skillsets/SS3_TBD">
+      <a href="../skillsets/SS3_IT_ICT_Student_Percentage">
         <img src="img/SS3-Working.png" width="100%">
       </a>
     </td>
