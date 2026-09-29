@@ -21,3 +21,11 @@
     - Provide git command descriptions
 
 2. [A2 README.md](a2/README.md "My A2 README.md file")
+    - Create conda virtual environment (*testenv*)
+    - Install required packages inside *testenv* only
+    - Export environment package list to *testenv.yml*
+    - Create *my_env_versions.py* program to display package versions
+    - Create *my_env_versions* on Jupyter Notebook
+    - Provide screenshot of conda environments
+    - Provide screenshots of program running
+    - Python Skill Sets included
