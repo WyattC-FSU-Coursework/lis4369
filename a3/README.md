@@ -31,7 +31,7 @@
 
 | [Skill Set 4: Calorie Percentage](../skillsets/SS4_Calorie_Percentage/) | [Skill Set 5: Selection Structures](../skillsets/SS5_Python_Selection_Structures/) | [Skill Set 6: Python Loops](../skillsets/SS6_Python_Loops/) |
 | :---: | :---: | :---: |
-| ![Skill Set 4](img/ss4.png) | ![Skill Set 5](img/ss5.png) | ![Skill Set 6](img/ss6.png) |
+| ![Skill Set 4](img/SS4-Working.png) | ![Skill Set 5](img/SS5-Working.png) | ![Skill Set 6](img/SS6-Working.png) |
 
 #### Tutorial Links:
 
