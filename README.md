@@ -29,3 +29,11 @@
     - Provide screenshot of conda environments
     - Provide screenshots of program running
     - Python Skill Sets included
+    
+3. [A3 README.md](a3/README.md)
+    - Backward-engineer helper video using Python
+    - Read "cleaned" patient data, and convert between .csv, .zip, and Excel formats
+    - Read Excel file from .zip archive, with error-checking
+    - Display patient gender distribution using bar plot
+    - Display patient age distribution using histogram and binned age ranges
+    - Python Skill Sets included

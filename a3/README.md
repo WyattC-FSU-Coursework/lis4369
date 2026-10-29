@@ -15,7 +15,7 @@
 * Assignment requirements, as per A1
 * Jupyter Notebook screenshots, as per A1
 * Link to A3 .ipynb file
-* Skill set links and screenshots
+* Python Skill Sets screenshots and source code
 
 > Program requirements (data analysis and visualization steps):
 >
@@ -23,29 +23,15 @@
 
 #### Assignment Screenshots:
 
-*Screenshot of A3 Jupyter Notebook:*
+*Animated Gif of A3 Jupyter Notebook:*
 
 ![A3 Jupyter Notebook](img/a3.gif)
 
-#### Skill Sets:
+### Python Skill Sets - Screenshots & Source Code
 
-*Skill Set 4 - Calorie Percentage:*
-
-[SS4 Source Code](../skillsets/SS4_Calorie_Percentage/ "SS4 Calorie Percentage")
-
-![SS4 Calorie Percentage](img/ss4.png)
-
-*Skill Set 5 - Python Selection Structures:*
-
-[SS5 Source Code](../skillsets/SS5_Python_Selection_Structures/ "SS5 Python Selection Structures")
-
-![SS5 Python Selection Structures](img/ss5.png)
-
-*Skill Set 6 - Python Loops:*
-
-[SS6 Source Code](../skillsets/SS6_Python_Loops/ "SS6 Python Loops")
-
-![SS6 Python Loops](img/ss6.png)
+| [Skill Set 4: Calorie Percentage](../skillsets/SS4_Calorie_Percentage/) | [Skill Set 5: Selection Structures](../skillsets/SS5_Python_Selection_Structures/) | [Skill Set 6: Python Loops](../skillsets/SS6_Python_Loops/) |
+| :---: | :---: | :---: |
+| ![Skill Set 4](img/ss4.png) | ![Skill Set 5](img/ss5.png) | ![Skill Set 6](img/ss6.png) |
 
 #### Tutorial Links:
 
