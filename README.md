@@ -37,3 +37,12 @@
     - Display patient gender distribution using bar plot
     - Display patient age distribution using histogram and binned age ranges
     - Python Skill Sets included
+
+
+4. [P1 README.md](p1/README.md)
+    - Backward-engineer helper video using Python
+    - Read Titanic data from remote .csv file into pandas DataFrame
+    - Precise data selection using loc and iloc (data slicing)
+    - Statistical analysis: mean, median, mode, standard deviation, variance
+    - Display age distribution using line graph
+    - Python Skill Sets included
