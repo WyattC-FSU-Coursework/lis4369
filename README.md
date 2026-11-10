@@ -46,3 +46,11 @@
     - Statistical analysis: mean, median, mode, standard deviation, variance
     - Display age distribution using line graph
     - Python Skill Sets included
+
+5. [A4 README.md](a4/README.md)
+    - Code and run demo.py using pandas_datareader to pull DJIA and S&P 500 data from FRED
+    - Backward-engineer helper video using Python
+    - Get S&P 500 1-year price history using yfinance
+    - Analyze and plot U.S. unemployment and inflation data from FRED
+    - Create interactive visualizations using Plotly Express
+    - Python Skill Sets included
