@@ -29,15 +29,9 @@
 
 ### Python Skill Sets - Screenshots & Source Code
 
-| [Skill Set 10: Using Dictionaries](../skillsets/SS10_Using_Dictionaries/) | [Skill Set 11: Random Number Generator](../skillsets/SS11_Random_Number_Generator/) | [Skill Set 12: Temperature Conversion](../skillsets/SS12_Temperature_Conversion/) |
+| [Skill Set 10: Using Dictionaries](../skillsets/SS10_Using_Dictionaries/) | [Skill Set 11: Random Number Generator](../skillsets/SS11_Psuedo_Random_Number_Generator/) | [Skill Set 12: Temperature Conversion](../skillsets/SS12_Temperature_Conversion_Program/) |
 | :---: | :---: | :---: |
 | ![Skill Set 10](img/SS10-Working.png) | ![Skill Set 11](img/SS11-Working.png) | ![Skill Set 12](img/SS12-Working.png) |
-
-#### Tutorial Links:
-
-*A4 Jupyter Notebook:*
-
-[a4.ipynb](a4.ipynb "A4 Jupyter Notebook")
 
 *demo.py Source Code:*
 
