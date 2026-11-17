@@ -54,3 +54,11 @@
     - Analyze and plot U.S. unemployment and inflation data from FRED
     - Create interactive visualizations using Plotly Express
     - Python Skill Sets included
+
+6. [A5 README.md](a5/README.md)
+    - Install R and RStudio
+    - Complete Learn to Use R tutorial (learn_to_use_r.R)
+    - Code and run lis4369_a5.R: data types, vectors, and Titanic data analysis
+    - Statistical analysis and data cleaning in R (na.rm, na.omit)
+    - Create boxplot and scatter plot visualizations in R
+    - Python Skill Sets included
