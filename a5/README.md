@@ -49,7 +49,3 @@
 *Tutorial:* [learn_to_use_r.R](learn_to_use_r.R "Learn to Use R Tutorial")
 
 *Assignment:* [lis4369_a5.R](lis4369_a5.R "A5 R Script")
-
-*Bitbucket Repo Link:*
-
-[Bitbucket Repo](https://bitbucket.org/wbc22/lis4369/ "Bitbucket Repo")

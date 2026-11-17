@@ -38,7 +38,3 @@
 *A3 Jupyter Notebook:*
 
 [a3.ipynb](a3.ipynb "A3 Jupyter Notebook")
-
-*Bitbucket Repo Link:*
-
-[Bitbucket Repo](https://bitbucket.org/wbc22/lis4369/ "Bitbucket Repo")

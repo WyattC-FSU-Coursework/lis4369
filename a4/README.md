@@ -36,7 +36,3 @@
 *demo.py Source Code:*
 
 [demo.py](demo.py "demo.py")
-
-*Bitbucket Repo Link:*
-
-[Bitbucket Repo](https://bitbucket.org/wbc22/lis4369/ "Bitbucket Repo")
