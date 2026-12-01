@@ -62,3 +62,11 @@
     - Statistical analysis and data cleaning in R (na.rm, na.omit)
     - Create boxplot and scatter plot visualizations in R
     - Python Skill Sets included
+
+7. [P2 README.md](p2/README.md)
+    - Backward-engineer requirements using R and Assignment 5 techniques
+    - Read Motor Trend Car Road Tests (mtcars) data from remote .csv file
+    - Data selection and filtering using $ notation, square brackets, and conditional logic
+    - Statistical analysis of horsepower: mean, median, min, max, quantiles, variance, standard deviation
+    - Output report to text file using sink()
+    - Create plots using ggplot() and plot()
